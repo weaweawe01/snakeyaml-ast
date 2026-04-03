@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:examples.collections.TypeSafeSetImplementationsTest$Box
+ in 'reader', line 2, column 3:
+    ? !!examples.collections.TypeSafeS ... 
+      ^

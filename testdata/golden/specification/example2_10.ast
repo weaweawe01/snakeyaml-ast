@@ -1,0 +1,15 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=hr
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0].value=Mark McGwire
+root{0}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1].value=Sammy Sosa
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=rbi
+root{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0].value=Sammy Sosa
+root{1}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1].value=Ken Griffey

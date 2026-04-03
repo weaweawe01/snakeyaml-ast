@@ -1,0 +1,12 @@
+root => sequence tag=tag:yaml.org,2002:seq
+root[0] => scalar tag=tag:yaml.org,2002:str
+root[0].value=Mark McGwire
+root[1] => scalar tag=tag:yaml.org,2002:str
+root[1].value=Sammy Sosa
+root[2] => scalar tag=tag:yaml.org,2002:str
+root[2].value=Ken Griffey
+root => sequence tag=tag:yaml.org,2002:seq
+root[0] => scalar tag=tag:yaml.org,2002:str
+root[0].value=Chicago Cubs
+root[1] => scalar tag=tag:yaml.org,2002:str
+root[1].value=St Louis Cardinals

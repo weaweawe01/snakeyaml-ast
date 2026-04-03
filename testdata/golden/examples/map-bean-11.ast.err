@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:examples.collections.TypeSafeMapTest$Developer222
+ in 'reader', line 11, column 10:
+      team3: !!examples.collections.TypeSafeM ... 
+             ^

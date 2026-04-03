@@ -1,0 +1,16 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=not-date
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=2002-04-28
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=picture
+root{1}.value => scalar tag=tag:yaml.org,2002:binary
+root{1}.value.value=R0lGODlhDAAMAIQAAP//9/X17unp5WZmZgAAAOfn515eXvPz7Y6OjuDg4J+fn5OTk6enp56enmleECcgggoBADs=
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=application specific tag
+root{2}.value => scalar tag=!something
+root{2}.value.value=The semantics of the tag
+above may be different for
+different documents.
+

@@ -1,0 +1,22 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=Table(id12, table)
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{0}.key.value=Row(id222)
+root{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:null
+root{0}.value[0]{0}.value.value=
+root{0}.value[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{1}.key.value=size
+root{0}.value[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[0]{1}.value.value=17
+root{0}.value[0]{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{2}.key.value=ratio
+root{0}.value[0]{2}.value => scalar tag=tag:yaml.org,2002:float
+root{0}.value[0]{2}.value.value=0.333
+root{0}.value[0]{3}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{3}.key.value=description
+root{0}.value[0]{3}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{3}.value.value=We do not need new lines here, just replace them all with spaces
+

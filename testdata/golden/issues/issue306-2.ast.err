@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:java.util.UUID
+ in 'reader', line 1, column 5:
+    id: !!java.util.UUID 'ac4877be-0c31- ... 
+        ^

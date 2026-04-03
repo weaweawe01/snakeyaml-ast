@@ -1,0 +1,33 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=company
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=developers
+root{0}.value{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[0]{0}.key.value=name
+root{0}.value{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[0]{0}.value.value=Fred
+root{0}.value{0}.value[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[0]{1}.key.value=role
+root{0}.value{0}.value[0]{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[0]{1}.value.value=creator
+root{0}.value{0}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[1]{0}.key.value=name
+root{0}.value{0}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[1]{0}.value.value=John
+root{0}.value{0}.value[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[1]{1}.key.value=role
+root{0}.value{0}.value[1]{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value[1]{1}.value.value=committer
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=name
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value.value=Yet Another Company
+root{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.key.value=location
+root{0}.value{2}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value.value=Maastricht

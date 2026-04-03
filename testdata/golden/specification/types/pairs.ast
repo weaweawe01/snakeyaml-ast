@@ -1,0 +1,37 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=Block tasks
+root{0}.value => sequence tag=tag:yaml.org,2002:pairs
+root{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{0}.key.value=meeting
+root{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{0}.value.value=with team.
+root{0}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{0}.key.value=meeting
+root{0}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{0}.value.value=with boss.
+root{0}.value[2] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[2]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[2]{0}.key.value=break
+root{0}.value[2]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[2]{0}.value.value=lunch.
+root{0}.value[3] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[3]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[3]{0}.key.value=meeting
+root{0}.value[3]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[3]{0}.value.value=with client.
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=Flow tasks
+root{1}.value => sequence tag=tag:yaml.org,2002:pairs
+root{1}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{0}.key.value=meeting
+root{1}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{0}.value.value=with team
+root{1}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{0}.key.value=meeting
+root{1}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{0}.value.value=with boss

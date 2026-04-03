@@ -1,0 +1,28 @@
+root => sequence tag=tag:yaml.org,2002:seq
+root[0] => mapping tag=tag:yaml.org,2002:map
+root[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.key.value=item
+root[0]{0}.value => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.value.value=Super Hoop
+root[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{1}.key.value=quantity
+root[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[0]{1}.value.value=1
+root[1] => mapping tag=tag:yaml.org,2002:map
+root[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.key.value=item
+root[1]{0}.value => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.value.value=Basketball
+root[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{1}.key.value=quantity
+root[1]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[1]{1}.value.value=4
+root[2] => mapping tag=tag:yaml.org,2002:map
+root[2]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{0}.key.value=item
+root[2]{0}.value => scalar tag=tag:yaml.org,2002:str
+root[2]{0}.value.value=Big Shoes
+root[2]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{1}.key.value=quantity
+root[2]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[2]{1}.value.value=1

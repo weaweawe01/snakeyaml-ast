@@ -1,0 +1,26 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=common
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=key
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{0}.value.value=1
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=key
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{1}.value.value=2
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=production
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{1}.value{0}.key.value=<<
+root{1}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.key.value=key
+root{1}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{0}.value{0}.value.value=1
+root{1}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.key.value=key
+root{1}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{0}.value{1}.value.value=2

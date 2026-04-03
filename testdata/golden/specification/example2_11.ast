@@ -1,0 +1,21 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => sequence tag=tag:yaml.org,2002:seq
+root{0}.key[0] => scalar tag=tag:yaml.org,2002:str
+root{0}.key[0].value=Detroit Tigers
+root{0}.key[1] => scalar tag=tag:yaml.org,2002:str
+root{0}.key[1].value=Chicago cubs
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => scalar tag=tag:yaml.org,2002:timestamp
+root{0}.value[0].value=2001-07-23
+root{1}.key => sequence tag=tag:yaml.org,2002:seq
+root{1}.key[0] => scalar tag=tag:yaml.org,2002:str
+root{1}.key[0].value=New York Yankees
+root{1}.key[1] => scalar tag=tag:yaml.org,2002:str
+root{1}.key[1].value=Atlanta Braves
+root{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[0] => scalar tag=tag:yaml.org,2002:timestamp
+root{1}.value[0].value=2001-07-02
+root{1}.value[1] => scalar tag=tag:yaml.org,2002:timestamp
+root{1}.value[1].value=2001-08-12
+root{1}.value[2] => scalar tag=tag:yaml.org,2002:timestamp
+root{1}.value[2].value=2001-08-14

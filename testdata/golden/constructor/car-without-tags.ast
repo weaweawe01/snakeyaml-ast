@@ -1,0 +1,33 @@
+root => mapping tag=!car
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=plate
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=12-XP-F4
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=wheels
+root{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{0}.key.value=id
+root{1}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[0]{0}.value.value=1
+root{1}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{0}.key.value=id
+root{1}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[1]{0}.value.value=2
+root{1}.value[2] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[2]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{0}.key.value=id
+root{1}.value[2]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[2]{0}.value.value=3
+root{1}.value[3] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[3]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3]{0}.key.value=id
+root{1}.value[3]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[3]{0}.value.value=4
+root{1}.value[4] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[4]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{0}.key.value=id
+root{1}.value[4]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[4]{0}.value.value=5

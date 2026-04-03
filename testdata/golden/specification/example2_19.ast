@@ -1,0 +1,21 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=canonical
+root{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value.value=12345
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=decimal
+root{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value.value=+12_345
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=sexagesimal
+root{2}.value => scalar tag=tag:yaml.org,2002:int
+root{2}.value.value=3:25:45
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=octal
+root{3}.value => scalar tag=tag:yaml.org,2002:int
+root{3}.value.value=014
+root{4}.key => scalar tag=tag:yaml.org,2002:str
+root{4}.key.value=hexadecimal
+root{4}.value => scalar tag=tag:yaml.org,2002:int
+root{4}.value.value=0xC

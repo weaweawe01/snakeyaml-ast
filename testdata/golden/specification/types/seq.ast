@@ -1,0 +1,43 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=Block style
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0].value=Mercury
+root{0}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1].value=Venus
+root{0}.value[2] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[2].value=Earth
+root{0}.value[3] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[3].value=Mars
+root{0}.value[4] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[4].value=Jupiter
+root{0}.value[5] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[5].value=Saturn
+root{0}.value[6] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[6].value=Uranus
+root{0}.value[7] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[7].value=Neptune
+root{0}.value[8] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[8].value=Pluto
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=Flow style
+root{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0].value=Mercury
+root{1}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1].value=Venus
+root{1}.value[2] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2].value=Earth
+root{1}.value[3] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3].value=Mars
+root{1}.value[4] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4].value=Jupiter
+root{1}.value[5] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[5].value=Saturn
+root{1}.value[6] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[6].value=Uranus
+root{1}.value[7] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[7].value=Neptune
+root{1}.value[8] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[8].value=Pluto

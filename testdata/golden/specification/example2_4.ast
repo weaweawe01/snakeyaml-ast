@@ -1,0 +1,27 @@
+root => sequence tag=tag:yaml.org,2002:seq
+root[0] => mapping tag=tag:yaml.org,2002:map
+root[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.key.value=name
+root[0]{0}.value => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.value.value=Mark McGwire
+root[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{1}.key.value=hr
+root[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[0]{1}.value.value=65
+root[0]{2}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{2}.key.value=avg
+root[0]{2}.value => scalar tag=tag:yaml.org,2002:float
+root[0]{2}.value.value=0.278
+root[1] => mapping tag=tag:yaml.org,2002:map
+root[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.key.value=name
+root[1]{0}.value => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.value.value=Sammy Sosa
+root[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{1}.key.value=hr
+root[1]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[1]{1}.value.value=63
+root[1]{2}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{2}.key.value=avg
+root[1]{2}.value => scalar tag=tag:yaml.org,2002:float
+root[1]{2}.value.value=0.288

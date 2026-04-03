@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:org.yaml.snakeyaml.issues.issue61.GenericListBeanTest$Bean
+ in 'reader', line 2, column 3:
+    - !!org.yaml.snakeyaml.issues.issu ... 
+      ^

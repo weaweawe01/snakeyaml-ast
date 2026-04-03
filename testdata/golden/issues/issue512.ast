@@ -1,0 +1,5 @@
+root => sequence tag=tag:yaml.org,2002:seq
+root[0] => scalar tag=tag:yaml.org,2002:str
+root[0].value=first entry
+root[1] => scalar tag=tag:yaml.org,2002:str
+root[1].value=second entry

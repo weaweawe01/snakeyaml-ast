@@ -1,0 +1,41 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=.input
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=foo
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value.value=first
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=simple
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=bar
+root{1}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{0}.value.value=123
+root{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.key.value=foo
+root{1}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value.value=first
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=complex
+root{2}.value => mapping tag=tag:yaml.org,2002:map
+root{2}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.key.value=foo
+root{2}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.value.value=override
+root{2}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{1}.key.value=bar
+root{2}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{2}.value{1}.value.value=234
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=complex-2
+root{3}.value => mapping tag=tag:yaml.org,2002:map
+root{3}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.value{0}.key.value=foo
+root{3}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{3}.value{0}.value.value=none
+root{3}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.value{1}.key.value=bar
+root{3}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{3}.value{1}.value.value=123

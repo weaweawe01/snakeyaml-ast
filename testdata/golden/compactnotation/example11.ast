@@ -1,0 +1,12 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=Box(id11, Main box)
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=top
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value.value=Item(id003, price=25.0, name=parrot)
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=bottom
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value.value=Item(id004, price=3.5, name=sweet)

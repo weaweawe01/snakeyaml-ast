@@ -1,0 +1,23 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=image1
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=repository
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value.value=some.re.po
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=tag
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value.value=1.2.3
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=image2
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=repository
+root{1}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value.value=some.re.po
+root{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.key.value=tag
+root{1}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value.value=1.2.3

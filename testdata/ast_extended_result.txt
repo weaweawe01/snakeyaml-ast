@@ -1,0 +1,3 @@
+﻿exit status 1
+FAIL	go_snakeyaml/tests	12.360s
+FAIL

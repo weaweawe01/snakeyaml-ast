@@ -1,0 +1,34 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=prize_cashBack_fixture
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=[prizes][0][bonusPrize]
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value.value=9
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=[prizes][0][options][19][value]
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value.value=25
+root{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.key.value=[prizes][0][options][20][value]
+root{0}.value{2}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value.value=3
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=prize_cashBack_sendEmail_fixture
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{1}.value{0}.key.value=<<
+root{1}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.key.value=[prizes][0][bonusPrize]
+root{1}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.value.value=9
+root{1}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.key.value=[prizes][0][options][19][value]
+root{1}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value.value=25
+root{1}.value{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.key.value=[prizes][0][options][20][value]
+root{1}.value{0}.value{2}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.value.value=3

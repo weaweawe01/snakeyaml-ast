@@ -1,0 +1,76 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=defines
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=serverPattern1
+root{0}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value{0}.key.value=type
+root{0}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value{0}.value.value=t3
+root{0}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value{1}.key.value=strage
+root{0}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{0}.value{1}.value.value=500
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=serverPattern2
+root{0}.value{1}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value{0}.key.value=type
+root{0}.value{1}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value{0}.value.value=t2
+root{0}.value{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value{1}.key.value=strage
+root{0}.value{1}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{1}.value{1}.value.value=250
+root{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.key.value=lbPattern1
+root{0}.value{2}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{2}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value{0}.key.value=name
+root{0}.value{2}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value{0}.value.value=lbForPublic
+root{0}.value{2}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value{1}.key.value=vpc
+root{0}.value{2}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value{1}.value.value=vpc1
+root{0}.value{3}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{3}.key.value=lbPattern2
+root{0}.value{3}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{3}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{3}.value{0}.key.value=name
+root{0}.value{3}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{3}.value{0}.value.value=lbForInternal
+root{0}.value{3}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{3}.value{1}.key.value=vpc
+root{0}.value{3}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{3}.value{1}.value.value=vpc1
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=current
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=assenbled1
+root{1}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.key.value=server
+root{1}.value{0}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.value{0}.key.value=type
+root{1}.value{0}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.value{0}.value.value=t3
+root{1}.value{0}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.value{1}.key.value=strage
+root{1}.value{0}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{0}.value{0}.value{1}.value.value=500
+root{1}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.key.value=lb
+root{1}.value{0}.value{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value{0}.key.value=name
+root{1}.value{0}.value{1}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value{0}.value.value=lbForPublic
+root{1}.value{0}.value{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value{1}.key.value=vpc
+root{1}.value{0}.value{1}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value{1}.value.value=vpc1

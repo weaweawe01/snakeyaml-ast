@@ -1,0 +1,30 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=link with
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0].value=library1.dll
+root{0}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1].value=library2.dll
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=link with
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{0}.key.value==
+root{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{0}.value.value=library1.dll
+root{0}.value[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{1}.key.value=version
+root{0}.value[0]{1}.value => scalar tag=tag:yaml.org,2002:float
+root{0}.value[0]{1}.value.value=1.2
+root{0}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{0}.key.value==
+root{0}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{0}.value.value=library2.dll
+root{0}.value[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{1}.key.value=version
+root{0}.value[1]{1}.value => scalar tag=tag:yaml.org,2002:float
+root{0}.value[1]{1}.value.value=2.3

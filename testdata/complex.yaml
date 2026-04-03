@@ -1,0 +1,17 @@
+---
+flow_seq: [1, 2, 3]
+flow_map: {a: 1, b: 2}
+anchor_test: &ref hello
+alias_test: *ref
+bool_val: true
+null_val: null
+float_val: 3.14
+block_literal: |
+  line1
+  line2
+block_folded: >
+  folded
+  text
+...
+---
+second: document

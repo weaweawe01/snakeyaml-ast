@@ -1,0 +1,59 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=version
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=3
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=services
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=rabbitmq
+root{1}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.key.value=container_name
+root{1}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.value.value=rabbitmq
+root{1}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.key.value=image
+root{1}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value.value=rabbitmq:3.8.2-management-alpine
+root{1}.value{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.key.value=ports
+root{1}.value{0}.value{2}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value{0}.value{2}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.value[0].value=15672:15672
+root{1}.value{0}.value{2}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.value[1].value=4369:4369
+root{1}.value{0}.value{2}.value[2] => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.value[2].value=5671:5671
+root{1}.value{0}.value{2}.value[3] => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.value[3].value=5672:5672
+root{1}.value{0}.value{2}.value[4] => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{2}.value[4].value=25672:25672
+root{1}.value{0}.value{3}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.key.value=environment
+root{1}.value{0}.value{3}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{3}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{0}.key.value=URL1
+root{1}.value{0}.value{3}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{0}.value.value=${EnvironmentKey1}
+root{1}.value{0}.value{3}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{1}.key.value=URL2
+root{1}.value{0}.value{3}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{1}.value.value=${EnvironmentEmpty}
+root{1}.value{0}.value{3}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{2}.key.value=URL3
+root{1}.value{0}.value{3}.value{2}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{2}.value.value=${EnvironmentEmpty:-server3}
+root{1}.value{0}.value{3}.value{3}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{3}.key.value=URL4
+root{1}.value{0}.value{3}.value{3}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{3}.value.value=${EnvironmentEmpty-server4}
+root{1}.value{0}.value{3}.value{4}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{4}.key.value=URL5
+root{1}.value{0}.value{3}.value{4}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{4}.value.value=${NonExistent:-server5}
+root{1}.value{0}.value{3}.value{5}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{5}.key.value=URL6
+root{1}.value{0}.value{3}.value{5}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{3}.value{5}.value.value=${NonExistent-server6}

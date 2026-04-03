@@ -1,0 +1,30 @@
+root => mapping tag=!ruby/object:Test::Module::Object
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=sub1
+root{0}.value => mapping tag=!ruby/object:Test::Module::Sub1
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=att1
+root{0}.value{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=att2
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{1}.value.value=0
+root{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.key.value=att3
+root{0}.value{2}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=sub2
+root{1}.value => mapping tag=!ruby/object:Test::Module::Sub2
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=att1
+root{1}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value.value=MyString
+root{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.key.value=att2
+root{1}.value{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value{1}.value[0] => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value[0].value=entry1
+root{1}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{2}.key.value=att3
+root{1}.value{2}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{2}.value.value=12345

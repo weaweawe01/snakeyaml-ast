@@ -1,0 +1,149 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=input
+root{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{0}.key.value=x
+root{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[0]{0}.value.value=1
+root{0}.value[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[0]{1}.key.value=y
+root{0}.value[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[0]{1}.value.value=2
+root{0}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{0}.key.value=x
+root{0}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[1]{0}.value.value=0
+root{0}.value[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[1]{1}.key.value=y
+root{0}.value[1]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[1]{1}.value.value=2
+root{0}.value[2] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[2]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[2]{0}.key.value=r
+root{0}.value[2]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[2]{0}.value.value=10
+root{0}.value[3] => mapping tag=tag:yaml.org,2002:map
+root{0}.value[3]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value[3]{0}.key.value=r
+root{0}.value[3]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value[3]{0}.value.value=1
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=result
+root{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{0}.key.value=x
+root{1}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[0]{0}.value.value=1
+root{1}.value[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{1}.key.value=y
+root{1}.value[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[0]{1}.value.value=2
+root{1}.value[0]{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{2}.key.value=r
+root{1}.value[0]{2}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[0]{2}.value.value=10
+root{1}.value[0]{3}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{3}.key.value=label
+root{1}.value[0]{3}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[0]{3}.value.value=center/big
+root{1}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{1}.value[1]{0}.key.value=<<
+root{1}.value[1]{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value[1]{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{0}.value{0}.key.value=x
+root{1}.value[1]{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[1]{0}.value{0}.value.value=1
+root{1}.value[1]{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{0}.value{1}.key.value=y
+root{1}.value[1]{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[1]{0}.value{1}.value.value=2
+root{1}.value[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{1}.key.value=r
+root{1}.value[1]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[1]{1}.value.value=10
+root{1}.value[1]{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{2}.key.value=label
+root{1}.value[1]{2}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1]{2}.value.value=center/big
+root{1}.value[2] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[2]{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{1}.value[2]{0}.key.value=<<
+root{1}.value[2]{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value[2]{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{0}.value{0}.key.value=x
+root{1}.value[2]{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[2]{0}.value{0}.value.value=0
+root{1}.value[2]{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{0}.value{1}.key.value=y
+root{1}.value[2]{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[2]{0}.value{1}.value.value=2
+root{1}.value[2]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{1}.key.value=y
+root{1}.value[2]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[2]{1}.value.value=5
+root{1}.value[2]{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{2}.key.value=r
+root{1}.value[2]{2}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[2]{2}.value.value=10
+root{1}.value[2]{3}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{3}.key.value=label
+root{1}.value[2]{3}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[2]{3}.value.value=center/big
+root{1}.value[3] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[3]{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{1}.value[3]{0}.key.value=ignore
+root{1}.value[3]{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[3]{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[3]{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3]{0}.value[0]{0}.key.value=x
+root{1}.value[3]{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[3]{0}.value[0]{0}.value.value=1
+root{1}.value[3]{0}.value[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3]{0}.value[0]{1}.key.value=y
+root{1}.value[3]{0}.value[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[3]{0}.value[0]{1}.value.value=2
+root{1}.value[3]{0}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[3]{0}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3]{0}.value[1]{0}.key.value=r
+root{1}.value[3]{0}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[3]{0}.value[1]{0}.value.value=10
+root{1}.value[3]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3]{1}.key.value=label
+root{1}.value[3]{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[3]{1}.value.value=center/big
+root{1}.value[4] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[4]{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{1}.value[4]{0}.key.value=<<
+root{1}.value[4]{0}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[4]{0}.value[0] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[4]{0}.value[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{0}.value[0]{0}.key.value=r
+root{1}.value[4]{0}.value[0]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[4]{0}.value[0]{0}.value.value=10
+root{1}.value[4]{0}.value[1] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[4]{0}.value[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{0}.value[1]{0}.key.value=x
+root{1}.value[4]{0}.value[1]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[4]{0}.value[1]{0}.value.value=0
+root{1}.value[4]{0}.value[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{0}.value[1]{1}.key.value=y
+root{1}.value[4]{0}.value[1]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[4]{0}.value[1]{1}.value.value=2
+root{1}.value[4]{0}.value[2] => mapping tag=tag:yaml.org,2002:map
+root{1}.value[4]{0}.value[2]{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{0}.value[2]{0}.key.value=r
+root{1}.value[4]{0}.value[2]{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[4]{0}.value[2]{0}.value.value=1
+root{1}.value[4]{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{1}.key.value=x
+root{1}.value[4]{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value[4]{1}.value.value=1
+root{1}.value[4]{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{2}.key.value=label
+root{1}.value[4]{2}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value[4]{2}.value.value=center/big

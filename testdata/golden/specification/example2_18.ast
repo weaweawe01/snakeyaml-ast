@@ -1,0 +1,10 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=plain
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=This unquoted scalar spans many lines.
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=quoted
+root{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value.value=So does this quoted scalar.
+

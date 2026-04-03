@@ -1,0 +1,8 @@
+while parsing a flow mapping
+ in 'reader', line 1, column 8:
+    pop :  {
+           ^
+expected ',' or '}', but got :
+ in 'reader', line 3, column 12:
+        peppery: salty
+               ^

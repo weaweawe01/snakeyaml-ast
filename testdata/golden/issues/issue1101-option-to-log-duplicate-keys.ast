@@ -1,0 +1,18 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=quarkus
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=banner
+root{0}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value{0}.key.value=enabled
+root{0}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:bool
+root{0}.value{0}.value{0}.value.value=false
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=banner
+root{0}.value{1}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value{0}.key.value=enabled
+root{0}.value{1}.value{0}.value => scalar tag=tag:yaml.org,2002:bool
+root{0}.value{1}.value{0}.value.value=true

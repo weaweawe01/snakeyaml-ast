@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:examples.collections.TypeSafeListWithInterfaceTest$Developer
+ in 'reader', line 5, column 3:
+    - !!examples.collections.TypeSafeL ... 
+      ^

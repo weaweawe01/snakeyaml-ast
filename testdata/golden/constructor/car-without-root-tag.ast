@@ -1,0 +1,27 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=map
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=id
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{0}.value.value=3
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=part
+root{1}.value => scalar tag=tag:yaml.org,2002:null
+root{1}.value.value=null
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=plate
+root{2}.value => scalar tag=tag:yaml.org,2002:str
+root{2}.value.value=12-XP-F4
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=wheel
+root{3}.value => mapping tag=tag:yaml.org,2002:map
+root{3}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.value{0}.key.value=id
+root{3}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{3}.value{0}.value.value=2
+root{4}.key => scalar tag=tag:yaml.org,2002:str
+root{4}.key.value=year
+root{4}.value => scalar tag=tag:yaml.org,2002:str
+root{4}.value.value=2008

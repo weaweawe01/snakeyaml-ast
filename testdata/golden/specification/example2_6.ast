@@ -1,0 +1,23 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=Mark McGwire
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=hr
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{0}.value.value=65
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=avg
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:float
+root{0}.value{1}.value.value=0.278
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=Sammy Sosa
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=hr
+root{1}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{0}.value.value=63
+root{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.key.value=avg
+root{1}.value{1}.value => scalar tag=tag:yaml.org,2002:float
+root{1}.value{1}.value.value=0.288

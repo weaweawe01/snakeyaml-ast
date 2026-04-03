@@ -1,0 +1,60 @@
+root => sequence tag=tag:clarkevans.com,2002:shape
+root[0] => mapping tag=tag:clarkevans.com,2002:circle
+root[0]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.key.value=center
+root[0]{0}.value => mapping tag=tag:yaml.org,2002:map
+root[0]{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.value{0}.key.value=x
+root[0]{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root[0]{0}.value{0}.value.value=73
+root[0]{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{0}.value{1}.key.value=y
+root[0]{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root[0]{0}.value{1}.value.value=129
+root[0]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[0]{1}.key.value=radius
+root[0]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[0]{1}.value.value=7
+root[1] => mapping tag=tag:clarkevans.com,2002:line
+root[1]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.key.value=start
+root[1]{0}.value => mapping tag=tag:yaml.org,2002:map
+root[1]{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.value{0}.key.value=x
+root[1]{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root[1]{0}.value{0}.value.value=73
+root[1]{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{0}.value{1}.key.value=y
+root[1]{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root[1]{0}.value{1}.value.value=129
+root[1]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{1}.key.value=finish
+root[1]{1}.value => mapping tag=tag:yaml.org,2002:map
+root[1]{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{1}.value{0}.key.value=x
+root[1]{1}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root[1]{1}.value{0}.value.value=89
+root[1]{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root[1]{1}.value{1}.key.value=y
+root[1]{1}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root[1]{1}.value{1}.value.value=102
+root[2] => mapping tag=tag:clarkevans.com,2002:label
+root[2]{0}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{0}.key.value=start
+root[2]{0}.value => mapping tag=tag:yaml.org,2002:map
+root[2]{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{0}.value{0}.key.value=x
+root[2]{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root[2]{0}.value{0}.value.value=73
+root[2]{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{0}.value{1}.key.value=y
+root[2]{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root[2]{0}.value{1}.value.value=129
+root[2]{1}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{1}.key.value=color
+root[2]{1}.value => scalar tag=tag:yaml.org,2002:int
+root[2]{1}.value.value=0xFFEEBB
+root[2]{2}.key => scalar tag=tag:yaml.org,2002:str
+root[2]{2}.key.value=text
+root[2]{2}.value => scalar tag=tag:yaml.org,2002:str
+root[2]{2}.value.value=Pretty vector drawing.

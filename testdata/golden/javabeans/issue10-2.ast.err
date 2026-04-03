@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:org.yaml.snakeyaml.issues.issue10.JDBCDataSource
+ in 'reader', line 4, column 3:
+    - !!org.yaml.snakeyaml.issues.issu ... 
+      ^

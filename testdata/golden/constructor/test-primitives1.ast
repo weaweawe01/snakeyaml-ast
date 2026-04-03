@@ -1,0 +1,85 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=byteClass
+root{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value.value=1
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=bytePrimitive
+root{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value.value=-3
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=shortClass
+root{2}.value => scalar tag=tag:yaml.org,2002:int
+root{2}.value.value=+0
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=shortPrimitive
+root{3}.value => scalar tag=tag:yaml.org,2002:int
+root{3}.value.value=-015
+root{4}.key => scalar tag=tag:yaml.org,2002:str
+root{4}.key.value=integer
+root{4}.value => scalar tag=tag:yaml.org,2002:int
+root{4}.value.value=5
+root{5}.key => scalar tag=tag:yaml.org,2002:str
+root{5}.key.value=intPrimitive
+root{5}.value => scalar tag=tag:yaml.org,2002:int
+root{5}.value.value=17
+root{6}.key => scalar tag=tag:yaml.org,2002:str
+root{6}.key.value=text
+root{6}.value => scalar tag=tag:yaml.org,2002:str
+root{6}.value.value=the text
+root{7}.key => scalar tag=tag:yaml.org,2002:str
+root{7}.key.value=id
+root{7}.value => scalar tag=tag:yaml.org,2002:int
+root{7}.value.value=13
+root{8}.key => scalar tag=tag:yaml.org,2002:str
+root{8}.key.value=longClass
+root{8}.value => scalar tag=tag:yaml.org,2002:int
+root{8}.value.value=11111111111
+root{9}.key => scalar tag=tag:yaml.org,2002:str
+root{9}.key.value=longPrimitive
+root{9}.value => scalar tag=tag:yaml.org,2002:int
+root{9}.value.value=9999999999
+root{10}.key => scalar tag=tag:yaml.org,2002:str
+root{10}.key.value=booleanClass
+root{10}.value => scalar tag=tag:yaml.org,2002:bool
+root{10}.value.value=True
+root{11}.key => scalar tag=tag:yaml.org,2002:str
+root{11}.key.value=booleanPrimitive
+root{11}.value => scalar tag=tag:yaml.org,2002:bool
+root{11}.value.value=on
+root{12}.key => scalar tag=tag:yaml.org,2002:str
+root{12}.key.value=charClass
+root{12}.value => scalar tag=tag:yaml.org,2002:int
+root{12}.value.value=2
+root{13}.key => scalar tag=tag:yaml.org,2002:str
+root{13}.key.value=charPrimitive
+root{13}.value => scalar tag=tag:yaml.org,2002:str
+root{13}.value.value=#
+root{14}.key => scalar tag=tag:yaml.org,2002:str
+root{14}.key.value=bigInteger
+root{14}.value => scalar tag=tag:yaml.org,2002:int
+root{14}.value.value=1234567890123456789012345678901234567890
+root{15}.key => scalar tag=tag:yaml.org,2002:str
+root{15}.key.value=floatClass
+root{15}.value => scalar tag=tag:yaml.org,2002:int
+root{15}.value.value=2
+root{16}.key => scalar tag=tag:yaml.org,2002:str
+root{16}.key.value=floatPrimitive
+root{16}.value => scalar tag=tag:yaml.org,2002:float
+root{16}.value.value=3.1416
+root{17}.key => scalar tag=tag:yaml.org,2002:str
+root{17}.key.value=doubleClass
+root{17}.value => scalar tag=tag:yaml.org,2002:float
+root{17}.value.value=4.0
+root{18}.key => scalar tag=tag:yaml.org,2002:str
+root{18}.key.value=doublePrimitive
+root{18}.value => scalar tag=tag:yaml.org,2002:float
+root{18}.value.value=+1.12e4
+root{19}.key => scalar tag=tag:yaml.org,2002:str
+root{19}.key.value=date
+root{19}.value => scalar tag=tag:yaml.org,2002:timestamp
+root{19}.value.value=2008-01-09
+root{20}.key => scalar tag=tag:yaml.org,2002:str
+root{20}.key.value=publicField
+root{20}.value => scalar tag=tag:yaml.org,2002:str
+root{20}.value.value=public

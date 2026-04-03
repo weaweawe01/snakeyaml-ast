@@ -1,0 +1,23 @@
+root => mapping tag=!Foo
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=aaa
+root{0}.value => scalar tag=!Bar1
+root{0}.value.value=123
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=bbb
+root{1}.value => sequence tag=!Bar2
+root{1}.value[0] => scalar tag=tag:yaml.org,2002:int
+root{1}.value[0].value=111
+root{1}.value[1] => scalar tag=tag:yaml.org,2002:str
+root{1}.value[1].value=ddd
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=ccc
+root{2}.value => mapping tag=!Bar3
+root{2}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.key.value=x
+root{2}.value{0}.value => scalar tag=tag:yaml.org,2002:float
+root{2}.value{0}.value.value=1
+root{2}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{1}.key.value=y
+root{2}.value{1}.value => scalar tag=tag:yaml.org,2002:float
+root{2}.value{1}.value.value=3.1416

@@ -1,0 +1,22 @@
+root => sequence tag=tag:yaml.org,2002:seq
+root[0] => sequence tag=tag:yaml.org,2002:seq
+root[0][0] => scalar tag=tag:yaml.org,2002:str
+root[0][0].value=name
+root[0][1] => scalar tag=tag:yaml.org,2002:str
+root[0][1].value=hr
+root[0][2] => scalar tag=tag:yaml.org,2002:str
+root[0][2].value=avg
+root[1] => sequence tag=tag:yaml.org,2002:seq
+root[1][0] => scalar tag=tag:yaml.org,2002:str
+root[1][0].value=Mark McGwire
+root[1][1] => scalar tag=tag:yaml.org,2002:int
+root[1][1].value=65
+root[1][2] => scalar tag=tag:yaml.org,2002:float
+root[1][2].value=0.278
+root[2] => sequence tag=tag:yaml.org,2002:seq
+root[2][0] => scalar tag=tag:yaml.org,2002:str
+root[2][0].value=Sammy Sosa
+root[2][1] => scalar tag=tag:yaml.org,2002:int
+root[2][1].value=63
+root[2][2] => scalar tag=tag:yaml.org,2002:float
+root[2][2].value=0.288

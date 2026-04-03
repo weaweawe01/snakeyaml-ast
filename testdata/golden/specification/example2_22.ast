@@ -1,0 +1,17 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=canonical
+root{0}.value => scalar tag=tag:yaml.org,2002:timestamp
+root{0}.value.value=2001-12-15T02:59:43.1Z
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=iso8601
+root{1}.value => scalar tag=tag:yaml.org,2002:timestamp
+root{1}.value.value=2001-12-14t21:59:43.10-05:00
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=spaced
+root{2}.value => scalar tag=tag:yaml.org,2002:timestamp
+root{2}.value.value=2001-12-14 21:59:43.10 -5
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=date
+root{3}.value => scalar tag=tag:yaml.org,2002:timestamp
+root{3}.value.value=2002-12-14

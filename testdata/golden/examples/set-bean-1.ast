@@ -1,0 +1,45 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=developers
+root{0}.value => mapping tag=tag:yaml.org,2002:set
+root{0}.value{0}.key => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key{0}.key.value=name
+root{0}.value{0}.key{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key{0}.value.value=John
+root{0}.value{0}.key{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key{1}.key.value=role
+root{0}.value{0}.key{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key{1}.value.value=founder
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:null
+root{0}.value{0}.value.value=null
+root{0}.value{1}.key => mapping tag=tag:yaml.org,2002:map
+root{0}.value{1}.key{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key{0}.key.value=name
+root{0}.value{1}.key{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key{0}.value.value=Karl
+root{0}.value{1}.key{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key{1}.key.value=role
+root{0}.value{1}.key{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key{1}.value.value=user
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:null
+root{0}.value{1}.value.value=null
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=name
+root{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value.value=Bean123
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=sorted
+root{2}.value => mapping tag=tag:yaml.org,2002:set
+root{2}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.key.value=one
+root{2}.value{0}.value => scalar tag=tag:yaml.org,2002:null
+root{2}.value{0}.value.value=null
+root{2}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{1}.key.value=three
+root{2}.value{1}.value => scalar tag=tag:yaml.org,2002:null
+root{2}.value{1}.value.value=null
+root{2}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{2}.key.value=two
+root{2}.value{2}.value => scalar tag=tag:yaml.org,2002:null
+root{2}.value{2}.value.value=null

@@ -1,0 +1,2 @@
+root => scalar tag=tag:yaml.org,2002:str
+root.value=Mark McGwire's year was crippled by a knee injury.

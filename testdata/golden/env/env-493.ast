@@ -1,0 +1,16 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=database
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=url
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.value.value=${DATABASE_URL:-jdbc:postgresql://localhost:5432/server493}
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=user
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value.value=${DATABASE_USER:-user493}
+root{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.key.value=password
+root{0}.value{2}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.value.value=${DATABASE_PASSWORD:-password493}

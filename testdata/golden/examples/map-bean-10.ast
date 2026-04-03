@@ -1,0 +1,45 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=data
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=aaa
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{0}.value.value=1
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=bbb
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{1}.value.value=2
+root{0}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{2}.key.value=zzz
+root{0}.value{2}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{2}.value.value=3
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=developers
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=team1
+root{1}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.key.value=name
+root{1}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{0}.value.value=Fred
+root{1}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.key.value=role
+root{1}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.value{1}.value.value=creator
+root{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.key.value=team2
+root{1}.value{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value{0}.key.value=name
+root{1}.value{1}.value{0}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value{0}.value.value=John
+root{1}.value{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value{1}.key.value=role
+root{1}.value{1}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.value{1}.value.value=committer
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=name
+root{2}.value => scalar tag=tag:yaml.org,2002:str
+root{2}.value.value=Bean123

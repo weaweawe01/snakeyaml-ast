@@ -1,0 +1,28 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=name
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=tian
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=type
+root{1}.value => mapping tag=tag:yaml.org,2002:map
+root{1}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{0}.key.value=x
+root{1}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{0}.value.value=254
+root{1}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{1}.key.value=y
+root{1}.value{1}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{1}.value.value=255
+root{1}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.value{2}.key.value=z
+root{1}.value{2}.value => scalar tag=tag:yaml.org,2002:int
+root{1}.value{2}.value.value=256
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=age
+root{2}.value => scalar tag=tag:yaml.org,2002:int
+root{2}.value.value=22
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=text
+root{3}.value => scalar tag=tag:yaml.org,2002:str
+root{3}.value.value=omit

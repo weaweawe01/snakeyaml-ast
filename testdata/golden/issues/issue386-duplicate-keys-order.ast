@@ -1,0 +1,33 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=key1
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=1st-1
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=key2
+root{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value.value=2nd-1
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=lostone
+root{2}.value => scalar tag=tag:yaml.org,2002:str
+root{2}.value.value=Not meeee!!!
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=key3
+root{3}.value => scalar tag=tag:yaml.org,2002:str
+root{3}.value.value=3rd-1
+root{4}.key => scalar tag=tag:yaml.org,2002:str
+root{4}.key.value=key2
+root{4}.value => scalar tag=tag:yaml.org,2002:str
+root{4}.value.value=2nd-2
+root{5}.key => scalar tag=tag:yaml.org,2002:str
+root{5}.key.value=key3
+root{5}.value => scalar tag=tag:yaml.org,2002:str
+root{5}.value.value=3rd-2
+root{6}.key => scalar tag=tag:yaml.org,2002:str
+root{6}.key.value=key1
+root{6}.value => scalar tag=tag:yaml.org,2002:str
+root{6}.value.value=1st-2
+root{7}.key => scalar tag=tag:yaml.org,2002:str
+root{7}.key.value=key3
+root{7}.value => scalar tag=tag:yaml.org,2002:str
+root{7}.value.value=3rd-3

@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:org.yaml.snakeyaml.constructor.Wheel
+ in 'reader', line 1, column 8:
+    wheel: !!org.yaml.snakeyaml.constructor ... 
+           ^

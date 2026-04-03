@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:examples.collections.TypeSafeMap2Test$SuperMan
+ in 'reader', line 5, column 5:
+      ? !!examples.collections.TypeSafeM ... 
+        ^

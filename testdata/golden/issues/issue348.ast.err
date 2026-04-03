@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:org.yaml.snakeyaml.issues.issue348.model.Foo
+ in 'reader', line 2, column 5:
+      - &foo !!org.yaml.snakeyaml.issues ... 
+        ^

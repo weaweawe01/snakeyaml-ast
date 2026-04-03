@@ -1,0 +1,26 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=color
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=BLACK
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=point
+root{1}.value => sequence tag=tag:yaml.org,2002:seq
+root{1}.value[0] => scalar tag=tag:yaml.org,2002:float
+root{1}.value[0].value=1.17
+root{1}.value[1] => scalar tag=tag:yaml.org,2002:float
+root{1}.value[1].value=3.14
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=point3d
+root{2}.value => sequence tag=tag:yaml.org,2002:seq
+root{2}.value[0] => sequence tag=tag:yaml.org,2002:seq
+root{2}.value[0][0] => scalar tag=tag:yaml.org,2002:float
+root{2}.value[0][0].value=1.96
+root{2}.value[0][1] => scalar tag=tag:yaml.org,2002:float
+root{2}.value[0][1].value=1.78
+root{2}.value[1] => scalar tag=tag:yaml.org,2002:float
+root{2}.value[1].value=345.1
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=id
+root{3}.value => scalar tag=tag:yaml.org,2002:int
+root{3}.value.value=123

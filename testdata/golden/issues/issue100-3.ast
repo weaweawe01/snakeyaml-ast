@@ -1,0 +1,38 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=data
+root{0}.value => mapping tag=tag:yaml.org,2002:map
+root{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{0}.key.value=age
+root{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value{0}.value.value=17
+root{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.key.value=id
+root{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value{1}.value.value=id002
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=id
+root{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value.value=id001
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=more
+root{2}.value => mapping tag=tag:yaml.org,2002:map
+root{2}.value{0}.key => scalar tag=tag:yaml.org,2002:merge
+root{2}.value{0}.key.value=<<
+root{2}.value{0}.value => mapping tag=tag:yaml.org,2002:map
+root{2}.value{0}.value{0}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.value{0}.key.value=age
+root{2}.value{0}.value{0}.value => scalar tag=tag:yaml.org,2002:int
+root{2}.value{0}.value{0}.value.value=17
+root{2}.value{0}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.value{1}.key.value=id
+root{2}.value{0}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{2}.value{0}.value{1}.value.value=id002
+root{2}.value{1}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{1}.key.value=id
+root{2}.value{1}.value => scalar tag=tag:yaml.org,2002:str
+root{2}.value{1}.value.value=more003
+root{2}.value{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.value{2}.key.value=complete
+root{2}.value{2}.value => scalar tag=tag:yaml.org,2002:bool
+root{2}.value{2}.value.value=true

@@ -1,0 +1,9 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=value
+root{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value.value=14
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=id
+root{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value.value=7f511847-781a-45df-9c8d-1e32e028b9b3

@@ -1,0 +1,25 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=canonical
+root{0}.value => scalar tag=tag:yaml.org,2002:float
+root{0}.value.value=1.23015e+3
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=exponential
+root{1}.value => scalar tag=tag:yaml.org,2002:float
+root{1}.value.value=12.3015e+02
+root{2}.key => scalar tag=tag:yaml.org,2002:str
+root{2}.key.value=sexagesimal
+root{2}.value => scalar tag=tag:yaml.org,2002:float
+root{2}.value.value=20:30.15
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=fixed
+root{3}.value => scalar tag=tag:yaml.org,2002:float
+root{3}.value.value=1_230.15
+root{4}.key => scalar tag=tag:yaml.org,2002:str
+root{4}.key.value=negative infinity
+root{4}.value => scalar tag=tag:yaml.org,2002:float
+root{4}.value.value=-.inf
+root{5}.key => scalar tag=tag:yaml.org,2002:str
+root{5}.key.value=not a number
+root{5}.value => scalar tag=tag:yaml.org,2002:float
+root{5}.value.value=.NaN

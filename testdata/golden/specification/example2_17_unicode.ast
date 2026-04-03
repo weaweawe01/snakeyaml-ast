@@ -1,0 +1,5 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=unicode
+root{0}.value => scalar tag=tag:yaml.org,2002:str
+root{0}.value.value=Sosa did fine.☺

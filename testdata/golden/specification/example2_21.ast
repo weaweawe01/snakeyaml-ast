@@ -1,0 +1,17 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:null
+root{0}.key.value=null
+root{0}.value => scalar tag=tag:yaml.org,2002:null
+root{0}.value.value=~
+root{1}.key => scalar tag=tag:yaml.org,2002:bool
+root{1}.key.value=true
+root{1}.value => scalar tag=tag:yaml.org,2002:bool
+root{1}.value.value=yes
+root{2}.key => scalar tag=tag:yaml.org,2002:bool
+root{2}.key.value=false
+root{2}.value => scalar tag=tag:yaml.org,2002:bool
+root{2}.value.value=no
+root{3}.key => scalar tag=tag:yaml.org,2002:str
+root{3}.key.value=string
+root{3}.value => scalar tag=tag:yaml.org,2002:str
+root{3}.value.value=12345

@@ -1,0 +1,8 @@
+root => mapping tag=tag:yaml.org,2002:map
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=application specific tag
+root{0}.value => scalar tag=!something
+root{0}.value.value=The semantics of the tag
+above may be different for
+different documents.
+

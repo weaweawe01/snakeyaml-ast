@@ -1,0 +1,4 @@
+Global tag is not allowed: tag:yaml.org,2002:java.util.LinkedHashMap
+ in 'reader', line 1, column 1:
+    &id002 !!java.util.LinkedHashMap
+    ^

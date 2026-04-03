@@ -1,0 +1,9 @@
+root => mapping tag=tag:ualberta.ca,2012:29
+root{0}.key => scalar tag=tag:yaml.org,2002:str
+root{0}.key.value=property1
+root{0}.value => scalar tag=tag:yaml.org,2002:int
+root{0}.value.value=0
+root{1}.key => scalar tag=tag:yaml.org,2002:str
+root{1}.key.value=property2
+root{1}.value => scalar tag=tag:yaml.org,2002:str
+root{1}.value.value=aaa
